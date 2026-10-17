@@ -1,0 +1,1 @@
+Documentación del sprint 2 "Grupo Kpop"
