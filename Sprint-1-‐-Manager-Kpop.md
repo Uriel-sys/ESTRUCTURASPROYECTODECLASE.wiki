@@ -1,5 +1,5 @@
 Documentación de sprint 1 - Manager Kpop.
-## ////Contenido////
+## ---Contenido---
 
 1. Planificación del Sprint (Sprint Backlog)
 2. Sprint Review
