@@ -9,14 +9,14 @@ Documentación de sprint 1 - Manager Kpop.
 
 Se llevo acabo la planificación del BackLog para el sprint 1, su descripción y su estado de asignación de cada historia de usuario.
 
-* "HU-01"| Inicialización de struct | Definición de la estructura `Idol` con sus atributos iniciales| 🟢 Completado |
-* "HU-02"| Verificación de Memoria | Acceso a miembros mediante punteros y verificación en memoria| 🟢 Completado |
-* "HU-03"| Consulta de Integrante | Función `mostrar` con parámetro de solo lectura `const Idol *`. | 🟢 Completado |
-* "HU-04"| Función Limitar | Clamping/delimitación segura de rangos (`min`, `max`). | 🟢 Completado |
-* "HU-05"| Ensayar | Incremento de popularidad y consumo de energía por referencia. | 🟢 Completado |
-* "HU-06"| Descansar | Recuperación de energía respetando `energia_max`. | 🟢 Completado |
-* "HU-07"| Esta Activa | Verificación booleana de nivel de energía disponible. | 🟢 Completado |
-* "HU-08"| Valor y Puntero | Demostración de paso por valor y paso por apuntador. | 🟢 Completado |
+* "HU-01"| Inicialización de struct | Definición de la estructura `Idol` con sus atributos iniciales| 🟢 Completado | Responsable: Uriel
+* "HU-02"| Verificación de Memoria | Acceso a miembros mediante punteros y verificación en memoria| 🟢 Completado | Responsable: Uriel
+* "HU-03"| Consulta de Integrante | Función `mostrar` con parámetro de solo lectura `const Idol *`. | 🟢 Completado | Responsable: Geraldine
+* "HU-04"| Función Limitar | Clamping/delimitación segura de rangos (`min`, `max`). | 🟢 Completado | Responsable: Geraldine
+* "HU-05"| Ensayar | Incremento de popularidad y consumo de energía por referencia. | 🟢 Completado | Responsable: Azul
+* "HU-06"| Descansar | Recuperación de energía respetando `energia_max`. | 🟢 Completado | Responsable: Azul
+* "HU-07"| Esta Activa | Verificación booleana de nivel de energía disponible. | 🟢 Completado | Responsable: Azul
+* "HU-08"| Valor y Puntero | Demostración de paso por valor y paso por apuntador. | 🟢 Completado | Responsable: Equipo
 
 BackLog en kanbanflow
 
@@ -28,4 +28,4 @@ Pendiente
 
 ## 3. Evidencias de terminal
 
-<img width="737" height="510" alt="image" src="https://github.com/user-attachments/assets/7c3ee7e7-1e78-4838-b71c-9dd4ead6cf63" />
+<img width="725" height="539" alt="image" src="https://github.com/user-attachments/assets/f85462d7-13f8-4552-8694-a37ff2cffdc7" />
