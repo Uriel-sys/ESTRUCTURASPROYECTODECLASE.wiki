@@ -1,0 +1,1 @@
+Documentación de sprint 1 - Manager Kpop.
