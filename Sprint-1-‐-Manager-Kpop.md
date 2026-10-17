@@ -28,10 +28,10 @@ Validar la primera versión del sistema de gestión de integrantes en C (`manage
 
 Criterios de Aceptación del Sprint 1
 | Criterio de Aceptación | Resultado | Evidencia / Observación |
-1. Lectura de Fans y Direcciones `%p`** | 🟢 Cumplido | Las tres formas de acceso a `fans` (`jennie.fans`, `(*p).fans`, `p->fans`) dan `12000` y las direcciones `(void*)&jennie` y `(void*)p` coinciden (`000000ECC73FFB20`). |
-2. Función `mostrar(&jennie)`** | 🟢 Cumplido | Imprime Nombre, Popularidad, Energía (`100/100`) y Fans correctamente formateados con saltos de línea. |
-3. Control de Rangos de Energía** | 🟢 Cumplido | 20 llamadas consecutivas a `ensayar` detienen la energía en `0` (nunca baja de 0). 20 llamadas a `descansar` detienen la energía en `100` (`energia_max`). |
-4. Paso por Valor y por Apuntador** | 🟢 Cumplido | Se demostró con `ensayar_por_valor` (mantiene el struct original intacto) y `ensayar` (modifica el struct por referencia).
+1. Lectura de Fans y Direcciones `%p`** | 🟢 Completado | Las tres formas de acceso a `fans` (`jennie.fans`, `(*p).fans`, `p->fans`) dan `12000` y las direcciones `(void*)&jennie` y `(void*)p` coinciden (`000000ECC73FFB20`). |
+2. Función `mostrar(&jennie)`** | 🟢 Completado | Imprime Nombre, Popularidad, Energía (`100/100`) y Fans correctamente formateados con saltos de línea. |
+3. Control de Rangos de Energía** | 🟢 Completado | 20 llamadas consecutivas a `ensayar` detienen la energía en `0` (nunca baja de 0). 20 llamadas a `descansar` detienen la energía en `100` (`energia_max`). |
+4. Paso por Valor y por Apuntador** | 🟢 Completado | Se demostró con `ensayar_por_valor` (mantiene el struct original intacto) y `ensayar` (modifica el struct por referencia).
 
 ## 3. Evidencias de terminal
 
