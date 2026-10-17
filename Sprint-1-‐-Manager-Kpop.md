@@ -26,6 +26,6 @@ BackLog en kanbanflow
 
 Pendiente
 
-## Evidencias de terminal
+## 3. Evidencias de terminal
 
 <img width="737" height="510" alt="image" src="https://github.com/user-attachments/assets/7c3ee7e7-1e78-4838-b71c-9dd4ead6cf63" />
