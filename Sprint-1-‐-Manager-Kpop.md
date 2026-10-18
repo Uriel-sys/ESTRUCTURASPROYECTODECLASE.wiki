@@ -26,6 +26,8 @@ BackLog en kanbanflow
 
 ## 2. Diagrama de flujo
 
+[Diagrama de flujo Sprint 1.pdf](https://github.com/user-attachments/files/33624550/Diagrama.de.flujo.Sprint.1.pdf)
+
 ## 3. Sprint Review
 * Objetivo del Review
 Validar la primera versión del sistema de gestión de integrantes en C (`manager.c`), demostrando el cumplimiento de la manipulación de estructuras, verificación de memoria mediante punteros, delimitación de datos de energía y la justificación conceptual del paso por valor y por apuntador.
