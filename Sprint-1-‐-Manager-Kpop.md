@@ -2,8 +2,9 @@ Documentación de sprint 1 - Manager Kpop.
 ## --- Contenido ---
 
 1. Planificación del Sprint (Sprint Backlog)
-2. Sprint Review
-3. Evidencias de ejecución
+2. Diagrama de flujo
+3. Sprint Review
+4. Evidencias de ejecución
 
 ## 1. Sprint BackLog
 
@@ -23,7 +24,9 @@ BackLog en kanbanflow
 
 <img width="924" height="481" alt="Captura de pantalla 2026-10-17 134032" src="https://github.com/user-attachments/assets/fd23980f-c498-4eca-b725-65c46e63543e" />
 
-## 2. Sprint Review
+## 2. Diagrama de flujo
+
+## 3. Sprint Review
 * Objetivo del Review
 Validar la primera versión del sistema de gestión de integrantes en C (`manager.c`), demostrando el cumplimiento de la manipulación de estructuras, verificación de memoria mediante punteros, delimitación de datos de energía y la justificación conceptual del paso por valor y por apuntador.
 
@@ -34,7 +37,7 @@ Criterios de Aceptación del Sprint 1
 3. Control de Rangos de Energía** | 🟢 Completado | 20 llamadas consecutivas a `ensayar` detienen la energía en `0` (nunca baja de 0). 20 llamadas a `descansar` detienen la energía en `100` (`energia_max`). |
 4. Paso por Valor y por Apuntador** | 🟢 Completado | Se demostró con `ensayar_por_valor` (mantiene el struct original intacto) y `ensayar` (modifica el struct por referencia).
 
-## 3. Evidencias de terminal
+## 4. Evidencias de terminal
 
 <img width="680" height="474" alt="image" src="https://github.com/user-attachments/assets/236c9ced-19b7-4a5c-8862-0acc176ce872" />
 
