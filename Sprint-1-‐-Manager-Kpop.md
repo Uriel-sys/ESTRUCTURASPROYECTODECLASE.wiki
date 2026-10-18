@@ -9,6 +9,7 @@ Documentación de sprint 1 - Manager Kpop.
 
 Se llevo acabo la planificación del BackLog para el sprint 1, su descripción y su estado de asignación de cada historia de usuario.
 
+* "HU-00"| Preparación del entorno | Crear repositorio en el cual se subirá el código | 🟢 Completado | Responsable: Uriel
 * "HU-01"| Inicialización de struct | Definición de la estructura `Idol` con sus atributos iniciales| 🟢 Completado | Responsable: Uriel
 * "HU-02"| Verificación de Memoria | Acceso a miembros mediante punteros y verificación en memoria| 🟢 Completado | Responsable: Uriel
 * "HU-03"| Consulta de Integrante | Función `mostrar` con parámetro de solo lectura `const Idol *`. | 🟢 Completado | Responsable: Geraldine
