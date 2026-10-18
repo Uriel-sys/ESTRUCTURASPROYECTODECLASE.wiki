@@ -2,11 +2,10 @@ Documentación del sprint 2 "Grupo Kpop"
 ## ---Contenido---
 
 1. Sprint Backlog
-2. Diagrama de Flujo
-3. Explicacion de HU-11 y diagrama de cajas
-4. Sprint Review
-5. Demostración de la Terminal
-
+2. Explicacion de HU-11 y diagrama de cajas
+3. Sprint Review
+4. Demostración de la Terminal
+5. Diagrama de Flujo
 ## 1. Sprint Backlog
 
 * "HU-09"| Colaboración segura entre dos integrantes | Función `colaboracion` y validaciones de punteros nulos | 🟢 Completado |
@@ -20,11 +19,7 @@ tabla en kanbanflow del backlog
 
 <img width="926" height="476" alt="image" src="https://github.com/user-attachments/assets/968dad90-6f73-48e6-bf34-362af66d5b47" />
 
-## 2. Diagrama de flujo
-
-
-
-## 3. Explicación de HU-11 y diagrama de cajas
+## 2. Explicación de HU-11 y diagrama de cajas
 
 Explicación de Intercambio de Structs vs. Intercambio de Apuntadores
 
@@ -38,14 +33,19 @@ Al hacer temp = turno; turno = otra; otra = temp; en la HU-10, las variables jen
 <img width="575" height="359" alt="image" src="https://github.com/user-attachments/assets/ef68cb43-4f2a-4557-8c15-9a3df61dd6df" />
 
 
-## 4. Sprint Review
+## 3. Sprint Review
 
 1. | `colaboracion(&jennie, &jennie)` devuelve `0` sin cambiar nada y `colaboracion(NULL, &rose)` no detiene el programa | 🟢 Completado |
 2. |  La dinámica de turnos termina y anuncia quién conserva energía | 🟢 Completado |
 3. | El equipo explica la diferencia entre intercambiar structs e intercambiar apuntadores | 🟢 Completado |
 4. | Una misma canción puede asignarse a dos integrantes y asignar_cancion(&jennie, NULL) se la quita | 🟢 Completado |
 
-## 5. Demostración de la terminal
+## 4. Demostración de la terminal
 <img width="734" height="535" alt="Captura de pantalla 2026-10-18 015557" src="https://github.com/user-attachments/assets/e26439df-22f5-4ea4-bb99-670302baa4ce" />
 <img width="737" height="515" alt="Captura de pantalla 2026-10-18 015616" src="https://github.com/user-attachments/assets/c3f6eed5-7017-4e8b-a0ca-a43d950e0016" />
 <img width="733" height="512" alt="Captura de pantalla 2026-10-18 015631" src="https://github.com/user-attachments/assets/0cdbd73a-70ac-4cb7-9274-88df64f77286" />
+
+## 5. Diagrama de flujo
+
+
+[Diagrama de flujo del Sprint 2.pdf](https://github.com/user-attachments/files/33624524/Diagrama.de.flujo.del.Sprint.2.pdf)
