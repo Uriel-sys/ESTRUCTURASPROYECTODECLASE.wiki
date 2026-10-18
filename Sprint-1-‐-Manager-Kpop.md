@@ -42,4 +42,5 @@ Criterios de Aceptación del Sprint 1
 ## 4. Evidencias de terminal
 
 <img width="680" height="474" alt="image" src="https://github.com/user-attachments/assets/236c9ced-19b7-4a5c-8862-0acc176ce872" />
+<img width="738" height="529" alt="image" src="https://github.com/user-attachments/assets/25363d12-8c66-4a3d-9e5c-c1c3a693ba7b" />
 
